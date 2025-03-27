@@ -1,0 +1,25 @@
+{
+  "version": 2,
+  "builds": [
+    {
+      "src": "api/*.js",
+      "use": "@vercel/node"
+    }
+  ],
+  "routes": [
+    {
+      "src": "/",
+      "dest": "/api/root.js"
+    },
+    {
+      "src": "/beacon",
+      "dest": "/api/beacon.js",
+      "methods": ["POST"]
+    },
+    {
+      "src": "/lookup",
+      "dest": "/api/lookup.js",
+      "methods": ["GET"]
+    }
+  ]
+}
